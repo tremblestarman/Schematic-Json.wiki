@@ -16,11 +16,11 @@
 
 ## 应用程序
 ### UI版
-* 界面操作
-    * 设置
-* 下载地址
+* [界面操作](https://github.com/tremblestarman/Schematic-Json/wiki/_new#%E7%95%8C%E9%9D%A2%E6%93%8D%E4%BD%9C)
+    * [设置](https://github.com/tremblestarman/Schematic-Json/wiki/_new#%E8%AE%BE%E7%BD%AE)
+* [下载地址](https://github.com/tremblestarman/Schematic-Json/wiki/_new#%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80)
 
 ### CMD版
-* CMD格式
-    * 模式列表
-* 下载地址
+* [CMD格式](https://github.com/tremblestarman/Schematic-Json/wiki/_new#cmd%E6%A0%BC%E5%BC%8F)
+    * [模式列表](https://github.com/tremblestarman/Schematic-Json/wiki/_new#%E6%A8%A1%E5%BC%8F%E5%88%97%E8%A1%A8)
+* [下载地址](https://github.com/tremblestarman/Schematic-Json/wiki/_new#%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80-1)
