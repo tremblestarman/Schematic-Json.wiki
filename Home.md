@@ -4,7 +4,7 @@
 * 目前版本：*1.0.5*
 ### 预览图片
 <img src="https://public.lightpic.info/image/FD91_59D1A1F40.jpg" width = "150" height = "150" alt="Demo-Deer" />
-<img src="https://public.lightpic.info/image/131E_5A3F6D330.jpg" width = "150" height = "150" alt="Demo-Dragon" />
+<img src="https://public.lightpic.info/image/4561_5A3FD71B0.jpg" width = "150" height = "150" alt="Demo-Dragon" />
 <img src="https://public.lightpic.info/image/6CB8_5A3FAE090.jpg" width = "150" height = "150" alt="Demo-Spawn" />
 <img src="https://public.lightpic.info/image/B333_5A3F6D330.jpg" width = "150" height = "150" alt="Demo-Kasumigaoka Utaha" />
 
