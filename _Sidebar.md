@@ -1,7 +1,7 @@
 ## 技术
 
-* Schematic
-* Json
+* [Schematic](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#schematic)
+* [Json](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#json)
 * 一个方块
     * 模型
         * 层级方块
