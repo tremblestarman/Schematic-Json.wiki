@@ -9,12 +9,12 @@
 <img src="https://public.lightpic.info/image/B333_5A3F6D330.jpg" width = "150" height = "150" alt="Demo-Kasumigaoka Utaha" />
 
 ***
-* ## 😊 优
+* ## 优
     * **简化** - 允许根据Schematic文件生成对应的Json模型，大大简化Json模型制作过程。
     * **模型** - 全面支持建筑方块、连接体。部分技术性方块待更新。
     * **材质** - 透明材质、colormap已被攻克。
     * **版本** - 允许生成适用于对应版本的Json模型。现在主要支持1.6-1.12版本。
-* ## ☹ 劣
+* ## 劣
     * **高** - Json模型占用资源较高。
     * **大** - Json模型文件较大。
     * **上** - 由于材质的局限，生成的Json模型不存在版本的向上兼容性。
