@@ -1,5 +1,5 @@
-## [主页](https://github.com/tremblestarman/Schematic-Json/wiki)
-
+# 主页
+* [简介](https://github.com/tremblestarman/Schematic-Json/wiki)
 ## 技术
 
 * [Schematic](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#schematic)
