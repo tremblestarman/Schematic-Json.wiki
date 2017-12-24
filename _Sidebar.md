@@ -1,4 +1,4 @@
-## 原理
+## 技术
 
 * Schematic
 * Json
