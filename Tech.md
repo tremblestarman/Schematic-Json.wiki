@@ -1,5 +1,5 @@
 # 技术
-## Schematic
+# Schematic
 使用[fnbt](https://github.com/fragmer/fNbt)读取Schematic文件，并将所有方块信息写入一个三维列表中。
 <br>要匹配一个方块的模型，我们只需要这个方块的类型，不需要额外的数据。
 <br>所以我们只需要使用到方块的`id`和`data`这两个基本的方块信息。
