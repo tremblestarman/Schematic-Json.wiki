@@ -63,9 +63,10 @@ public class Model
 * **Height=7** - 流体、活塞臂、火、炼药锅、漏斗、雪层；
 * **Height=8** - 几乎所有建筑方块、台阶。
 
-`g - Height=1（不完整）
-b - Height=4（底部）
-t - Height=4（顶部） 真实高度 = Height * 0.125`
+`g：Height=1（不完整）,
+b：Height=4（底部）,
+t：Height=4（顶部）,
+真实高度 = Height * 0.125`
 ### 连接体
 分为3个高度、3种类型：
 * **Height=1** - 玻璃板、铁栅栏；
