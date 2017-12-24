@@ -9,9 +9,10 @@
         * [层级方块](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E5%B1%82%E7%BA%A7%E6%96%B9%E5%9D%97)
         * [连接体](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E8%BF%9E%E6%8E%A5%E4%BD%93)
     * [材质](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E6%9D%90%E8%B4%A8)
-        * 普通uv
-        * 生物群系uv
-* 技术处理
+        * [普通](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E6%99%AE%E9%80%9A)
+        * [透明](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E9%80%8F%E6%98%8E)
+        * [ColorMap](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#colormap)
+* [技术处理](https://github.com/tremblestarman/Schematic-Json/wiki/Tech#%E6%8A%80%E6%9C%AF%E5%A4%84%E7%90%86)
 
 ## 应用程序
 ### UI版
