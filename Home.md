@@ -4,6 +4,8 @@
 * 目前版本：*1.0.5*
 ### 预览图片
 ![Demo-Deer](https://public.lightpic.info/image/FD91_59D1A1F40.jpg)
+![Demo-World Tree](https://public.lightpic.info/image/131E_5A3F6D330.jpg)
+![Demo-Kasumigaoka Utaha](https://public.lightpic.info/image/B333_5A3F6D330.jpg)
 ***
 * ## 😊 优
     * **简化** - 允许根据Schematic文件**生成对应的Json模型，大大简化Json模型制作过程。
