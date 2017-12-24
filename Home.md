@@ -2,7 +2,7 @@
 本软件用于将Minecraft中生成的**Schematic文件**，转化为Minecraft材质中所用的**Json模型**。
 * 首次更新：*2017.2.07*
 * 目前版本：*1.0.5*
-![Demo - Deer](https://wx3.sinaimg.cn/mw1024/d0cc3e89gy1fk35bmm36uj20u00k0tem.jpg)
+![Demo - Deer](https://public.lightpic.info/image/FD91_59D1A1F40.jpg)
 ***
 * ## 😊 优
     * **简化** - 允许根据Schematic文件**生成对应的Json模型，大大简化Json模型制作过程。
