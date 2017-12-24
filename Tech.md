@@ -132,7 +132,7 @@ return uv{x,y};
 /// <param name="pixel_range">像素随机范围</param>
 /// <param name="rich">是否使用foliage(默认为grass)</param>
 /// <param name="warm">像素深度</param>
-/// <returns>uv compound</returns>
+/// <returns>uv坐标</returns>
 static public float[] getColorMapUV(float temp, float rain, int pixel_range = 0, bool rich = false, float warm = 0.0f)
 {
     float[] uv = new[] { /*uv-x*/0.0f, /*uv-y*/0.0f };
