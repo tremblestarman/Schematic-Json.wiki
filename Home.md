@@ -2,6 +2,7 @@
 本软件用于将Minecraft中生成的**Schematic文件**，转化为Minecraft材质中所用的**Json模型**。
 * 首次更新：*2017.2.07*
 * 目前版本：*1.0.5*
+* 重置项目： **[Block2Json](https://github.com/tremblestarman/Block2Json)**
 ### 预览图片
 <img src="https://public.lightpic.info/image/FD91_59D1A1F40.jpg" width = "150" height = "150" alt="Demo-Deer" />
 <img src="https://public.lightpic.info/image/4561_5A3FD71B0.jpg" width = "150" height = "150" alt="Demo-Dragon" />
